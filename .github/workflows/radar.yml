@@ -1,4 +1,4 @@
-name: Scan and publish IIT Job Radar
+name: Scan and publish Government Job
 on:
   schedule:
     - cron: '17 * * * *'

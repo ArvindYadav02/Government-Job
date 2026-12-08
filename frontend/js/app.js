@@ -126,7 +126,7 @@ function dashboards() {
   const weekStart = offset(today, -((new Date(today+'T00:00:00Z').getUTCDay()+6)%7));
   const search = e('form',{action:'jobs.html'},e('input',{name:'q',type:'search','aria-label':'Search vacancies',placeholder:'Search roles, institutions or advertisement numbers'}),e('button',{type:'submit'},'Search vacancies'));
   const short = live.filter(j=>j.deadline<=offset(today,7)).sort(deadline);
-  main.append(e('section',{class:'hero'},e('h1',{},'Academic recruitment dashboard'),e('p',{},'Find official recruitment advertisements, deadlines and updates across India.'),search),
+  main.append(e('section',{class:'hero'},e('h1',{},'Government Job'),e('p',{},'Find official recruitment advertisements, deadlines and updates across India.'),search),
     e('section',{class:'grid stats','aria-label':'Recruitment overview'},
       tile(dataset.updated_at?live.length:'—','Active listings'),tile(dataset.updated_at?publishedAds(today,today):'—','Published today'),
       tile(dataset.updated_at?publishedAds(weekStart,today):'—','Published this week'),tile(dataset.updated_at?short.length:'—','Closing within 7 days'),

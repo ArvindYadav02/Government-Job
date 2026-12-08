@@ -1,6 +1,6 @@
-# IIT Job Radar
+# Government Job
 
-IIT Job Radar monitors official recruitment sources for all 23 IITs and a starter set of Central Universities, State Universities, NITs and IIITs. Use the Institution type filter on All Vacancies to browse each group. A Python worker discovers advertisements and recruitment notices, preserves history in SQLite, and exports JSON to a static website. Browser settings, candidate profiles and application tracking are kept in local storage. IIT Job Radar is an independent project.
+Government Job monitors official recruitment sources for all 23 IITs and a starter set of Central Universities, State Universities, NITs and IIITs. Use the Institution type filter on All Vacancies to browse each group. A Python worker discovers advertisements and recruitment notices, preserves history in SQLite, and exports JSON to a static website. Browser settings, candidate profiles and application tracking are kept in local storage. Government Job is an independent project.
 
 ## Run on Windows
 
@@ -58,14 +58,14 @@ These steps publish the site when you choose to perform them. A public repositor
 1. Create an empty repository named `IIT-Job-Radar`. Review staged files to confirm there are no credentials, private profiles or application records.
 2. Run the following from the project folder. Replace `YOUR-ACCOUNT` with your GitHub username or organisation.
 3. In **Settings → Pages**, choose **GitHub Actions** under **Build and deployment → Source**. Allow the default branch to deploy to the `github-pages` environment.
-4. From **Actions → Scan and publish IIT Job Radar**, run the workflow on the default branch. Leave notifications off for the initial scan unless you intend to send alerts.
+4. From **Actions → Scan and publish Government Job**, run the workflow on the default branch. Leave notifications off for the initial scan unless you intend to send alerts.
 5. Confirm the scan job created a `radar-state` branch and the publish job reported a Pages URL. That branch contains the SQLite monitoring history and alert delivery identifiers, separate from the Pages artifact. Allow the workflow token to write to the state branch. It needs no personal access token.
 
 ```powershell
 git init -b main
 git add .
 git status --short
-git commit -m "Add IIT Job Radar"
+git commit -m "Add Government Job"
 git remote add origin https://github.com/YOUR-ACCOUNT/IIT-Job-Radar.git
 git push -u origin main
 ```
