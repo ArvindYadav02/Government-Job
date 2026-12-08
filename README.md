@@ -72,6 +72,10 @@ git push -u origin main
 
 The schedule runs hourly at minute 17 UTC, or minute 47 IST, on the default branch. GitHub can delay or drop scheduled runs during high load. Inactive public repositories can have scheduled workflows disabled after 60 days. Re-enable the workflow in the Actions tab when needed. [GitHub schedule events](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule) · [Managing disabled workflows](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/disable-and-enable-workflows)
 
+## Optional Cloudflare address
+
+The [Cloudflare address](https://government-job.recruitment-india.workers.dev/) serves the same dashboard. The Worker fetches vacancy and monitoring JSON from GitHub Pages, where GitHub Actions publishes the hourly scans. A bundled snapshot is available when the public data feed is unreachable. Run `npx wrangler@4.171.1 deploy` after signing in to Cloudflare to publish changes to the frontend or Worker.
+
 ## Telegram and optional email
 
 1. Use Telegram’s verified `@BotFather` account and send `/newbot`. Store the returned token privately.
