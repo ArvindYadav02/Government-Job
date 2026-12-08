@@ -11,7 +11,7 @@ export default {
     try {
       const response = await fetch(dataOrigin + path, {
         method: request.method,
-        redirect: 'error',
+        redirect: 'manual',
         signal: AbortSignal.timeout(5000),
       });
       if (response.ok && response.headers.get('content-type')?.includes('application/json')) {
@@ -19,6 +19,7 @@ export default {
           headers: {
             'content-type': 'application/json; charset=utf-8',
             'cache-control': 'public, max-age=120',
+            'x-government-job-feed': 'live',
           },
         });
       }
