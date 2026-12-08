@@ -1,0 +1,414 @@
+[
+  {
+    "id": "bhu",
+    "name": "IIT (BHU) Varanasi",
+    "urls": [
+      "https://iitbhu.ac.in/recruitment_nf",
+      "https://www.iitbhu.ac.in/positions"
+    ],
+    "domains": [
+      "iitbhu.ac.in"
+    ],
+    "verification": "Official listing located; automated scan pending"
+  },
+  {
+    "id": "bombay",
+    "name": "IIT Bombay",
+    "urls": [
+      "https://iitb.ac.in/career/apply/staff?page=1",
+      "https://rnd.iitb.ac.in/index.php/jobs"
+    ],
+    "domains": [
+      "iitb.ac.in"
+    ],
+    "verification": "Official listing located; automated scan pending"
+  },
+  {
+    "id": "delhi",
+    "name": "IIT Delhi",
+    "urls": [
+      "https://home.iitd.ac.in/jobs-iitd/index.php"
+    ],
+    "domains": [
+      "iitd.ac.in"
+    ],
+    "verification": "Official listing located; automated scan pending"
+  },
+  {
+    "id": "kanpur",
+    "name": "IIT Kanpur",
+    "urls": [
+      "https://iitk.ac.in/recruitment",
+      "https://iitk.ac.in/staff-vacancies",
+      "https://iitk.ac.in/dofa/index.php/current-openings"
+    ],
+    "domains": [
+      "iitk.ac.in"
+    ],
+    "verification": "Official listing located; automated scan pending"
+  },
+  {
+    "id": "madras",
+    "name": "IIT Madras",
+    "urls": [
+      "https://recruit.iitm.ac.in/",
+      "https://www.iitm.ac.in/careers/non-teaching-positions",
+      "https://icandsr.iitm.ac.in/careers/index.php"
+    ],
+    "domains": [
+      "iitm.ac.in"
+    ],
+    "verification": "Official listing located; automated scan pending"
+  },
+  {
+    "id": "kharagpur",
+    "name": "IIT Kharagpur",
+    "urls": [
+      "https://erp.iitkgp.ac.in/CAREER/auth/opening.htm",
+      "https://erp.iitkgp.ac.in/SricWeb/temporaryJobs.htm"
+    ],
+    "domains": [
+      "iitkgp.ac.in"
+    ],
+    "verification": "Official listing located; automated scan pending",
+    "project_feeds": {
+      "https://erp.iitkgp.ac.in/SricWeb/temporaryJobs.htm": "https://erp.iitkgp.ac.in/SricWeb/viewTemporaryJobDetails.htm"
+    }
+  },
+  {
+    "id": "roorkee",
+    "name": "IIT Roorkee",
+    "urls": [
+      "https://www.iitr.ac.in/Careers/Other%20job%20openings/Non-Teaching%20Jobs.html",
+      "https://iitr.ac.in/Administration/Job%20Openings/index.html"
+    ],
+    "domains": [
+      "iitr.ac.in"
+    ],
+    "verification": "Official listing located; automated scan pending"
+  },
+  {
+    "id": "guwahati",
+    "name": "IIT Guwahati",
+    "urls": [
+      "https://iitg.ac.in/iitg_reqr?ct=YjY3OFRpbEJoZmZtYjdiaW5Hdjd4dz09",
+      "https://www.iitg.ac.in/iitg_post_category?cate=YU5UNU9zb2d1RUN1VURmNTQ2NUI1Zz09"
+    ],
+    "domains": [
+      "iitg.ac.in"
+    ],
+    "verification": "Official listing located; automated scan pending"
+  },
+  {
+    "id": "hyderabad",
+    "name": "IIT Hyderabad",
+    "urls": [
+      "https://iith.ac.in/careers/"
+    ],
+    "domains": [
+      "iith.ac.in"
+    ],
+    "verification": "Official listing located; automated scan pending"
+  },
+  {
+    "id": "indore",
+    "name": "IIT Indore",
+    "urls": [
+      "https://www3.iiti.ac.in/recruitments/non-teaching-recruitment"
+    ],
+    "domains": [
+      "iiti.ac.in"
+    ],
+    "verification": "Official listing located; automated scan pending"
+  },
+  {
+    "id": "gandhinagar",
+    "name": "IIT Gandhinagar",
+    "urls": [
+      "https://iitgn.ac.in/careers/staff",
+      "https://iitgn.ac.in/careers/non-academic-staff",
+      "https://iitgn.ac.in/careers/contract-positions"
+    ],
+    "domains": [
+      "iitgn.ac.in"
+    ],
+    "verification": "Official listing located; automated scan pending"
+  },
+  {
+    "id": "ropar",
+    "name": "IIT Ropar",
+    "urls": [
+      "https://www.iitrpr.ac.in/nonteachingrecruitment",
+      "https://www.iitrpr.ac.in/staff-positions-iitrpr"
+    ],
+    "domains": [
+      "iitrpr.ac.in"
+    ],
+    "verification": "Official listing located; automated scan pending"
+  },
+  {
+    "id": "patna",
+    "name": "IIT Patna",
+    "urls": [
+      "https://recruitment.iitp.ac.in/",
+      "https://www.iitp.ac.in/notices"
+    ],
+    "domains": [
+      "iitp.ac.in"
+    ],
+    "verification": "Official listing located; automated scan pending",
+    "render_urls": [
+      "https://www.iitp.ac.in/notices"
+    ]
+  },
+  {
+    "id": "bhubaneswar",
+    "name": "IIT Bhubaneswar",
+    "urls": [
+      "https://www.iitbbs.ac.in/index.php/home/jobs/",
+      "https://recruitment.iitbbs.ac.in/"
+    ],
+    "domains": [
+      "iitbbs.ac.in"
+    ],
+    "verification": "Official listing located; automated scan pending"
+  },
+  {
+    "id": "jodhpur",
+    "name": "IIT Jodhpur",
+    "urls": [
+      "https://iitj.ac.in/office-of-recruitment-nf/en/Non-Teaching-Staff-Recruitment",
+      "https://www.iitj.ac.in/main/en/recruitments"
+    ],
+    "domains": [
+      "iitj.ac.in"
+    ],
+    "verification": "Official listing located; automated scan pending"
+  },
+  {
+    "id": "mandi",
+    "name": "IIT Mandi",
+    "urls": [
+      "https://iitmandi.ac.in/recruitments/non-teaching"
+    ],
+    "domains": [
+      "iitmandi.ac.in"
+    ],
+    "verification": "Official listing located; automated scan pending"
+  },
+  {
+    "id": "palakkad",
+    "name": "IIT Palakkad",
+    "urls": [
+      "https://joinus.iitpkd.ac.in/",
+      "https://iitpkd.ac.in/resstaffrect",
+      "https://iitpkd.ac.in/contract-positions"
+    ],
+    "domains": [
+      "iitpkd.ac.in"
+    ],
+    "verification": "Official listing located; automated scan pending"
+  },
+  {
+    "id": "tirupati",
+    "name": "IIT Tirupati",
+    "urls": [
+      "https://iittp.ac.in/Announcements",
+      "https://www.iittp.ac.in/Project_Positions",
+      "https://old.iittp.ac.in/recruitment"
+    ],
+    "domains": [
+      "iittp.ac.in"
+    ],
+    "verification": "Official listing located; automated scan pending",
+    "render_urls": [
+      "https://iittp.ac.in/Announcements",
+      "https://www.iittp.ac.in/Project_Positions",
+      "https://old.iittp.ac.in/recruitment"
+    ]
+  },
+  {
+    "id": "bhilai",
+    "name": "IIT Bhilai",
+    "urls": [
+      "https://iitbhilai.ac.in/index.php?pid=institute_staff_rec",
+      "https://www.iitbhilai.ac.in/index.php?pid=rnd_staff_rec"
+    ],
+    "domains": [
+      "iitbhilai.ac.in"
+    ],
+    "verification": "Official listing located; automated scan pending"
+  },
+  {
+    "id": "goa",
+    "name": "IIT Goa",
+    "urls": [
+      "https://iitgoa.ac.in/careers-iitgoa/",
+      "https://iitgoa.ac.in/non-teaching-position-on-contract/"
+    ],
+    "domains": [
+      "iitgoa.ac.in"
+    ],
+    "verification": "Official listing located; automated scan pending"
+  },
+  {
+    "id": "jammu",
+    "name": "IIT Jammu",
+    "urls": [
+      "https://www.iitjammu.ac.in/staff-recruitment",
+      "https://www.iitjammu.ac.in/contract-project"
+    ],
+    "domains": [
+      "iitjammu.ac.in"
+    ],
+    "verification": "Official listing located; automated scan pending",
+    "render_urls": [
+      "https://www.iitjammu.ac.in/staff-recruitment",
+      "https://www.iitjammu.ac.in/contract-project"
+    ]
+  },
+  {
+    "id": "dharwad",
+    "name": "IIT Dharwad",
+    "urls": [
+      "https://www.iitdh.ac.in/staff-recruitment",
+      "https://www.iitdh.ac.in/other-recruitments"
+    ],
+    "domains": [
+      "iitdh.ac.in"
+    ],
+    "verification": "Official listing located; automated scan pending"
+  },
+  {
+    "id": "dhanbad",
+    "name": "IIT (ISM) Dhanbad",
+    "urls": [
+      "https://www.iitism.ac.in/all-active-notices"
+    ],
+    "domains": [
+      "iitism.ac.in"
+    ],
+    "verification": "Official listing located; automated scan pending"
+  },
+  {
+    "id": "delhi-university",
+    "name": "University of Delhi",
+    "type": "Central University",
+    "urls": [
+      "https://www.du.ac.in/index.php?page=work-with-du"
+    ],
+    "domains": [
+      "du.ac.in",
+      "uod.ac.in"
+    ],
+    "verification": "Official listing located; automated scan pending"
+  },
+  {
+    "id": "jnu",
+    "name": "Jawaharlal Nehru University",
+    "type": "Central University",
+    "urls": [
+      "https://www.jnu.ac.in/career"
+    ],
+    "domains": [
+      "jnu.ac.in"
+    ],
+    "verification": "Official listing located; automated scan pending"
+  },
+  {
+    "id": "uoh",
+    "name": "University of Hyderabad",
+    "type": "Central University",
+    "urls": [
+      "https://uohyd.ac.in/careers-uoh/"
+    ],
+    "domains": [
+      "uohyd.ac.in"
+    ],
+    "verification": "Official listing located; automated scan pending"
+  },
+  {
+    "id": "anna",
+    "name": "Anna University",
+    "type": "State University",
+    "urls": [
+      "https://annauniv.edu/events.php"
+    ],
+    "domains": [
+      "annauniv.edu"
+    ],
+    "verification": "Official listing located; automated scan pending"
+  },
+  {
+    "id": "madras-university",
+    "name": "University of Madras",
+    "type": "State University",
+    "urls": [
+      "https://www.unom.ac.in/index.php?route=miscelleneous%2Fappointment"
+    ],
+    "domains": [
+      "unom.ac.in"
+    ],
+    "verification": "Official listing located; automated scan pending"
+  },
+  {
+    "id": "jadavpur",
+    "name": "Jadavpur University",
+    "type": "State University",
+    "urls": [
+      "https://jadavpuruniversity.in/type-notifications/recruitment/"
+    ],
+    "domains": [
+      "jadavpuruniversity.in"
+    ],
+    "verification": "Official listing located; automated scan pending"
+  },
+  {
+    "id": "nitt",
+    "name": "NIT Tiruchirappalli",
+    "type": "NIT",
+    "urls": [
+      "https://www.nitt.edu/home/other/jobs/"
+    ],
+    "domains": [
+      "nitt.edu"
+    ],
+    "verification": "Official listing located; automated scan pending"
+  },
+  {
+    "id": "nitk",
+    "name": "NIT Karnataka, Surathkal",
+    "type": "NIT",
+    "urls": [
+      "https://www.l1.nitk.ac.in/recruitment-notification-for-non-teaching-positions"
+    ],
+    "domains": [
+      "nitk.ac.in"
+    ],
+    "verification": "Official listing located; automated scan pending"
+  },
+  {
+    "id": "iiita",
+    "name": "IIIT Allahabad",
+    "type": "IIIT",
+    "urls": [
+      "https://www.iiita.ac.in/-archive-announcements"
+    ],
+    "domains": [
+      "iiita.ac.in"
+    ],
+    "verification": "Official listing located; automated scan pending"
+  },
+  {
+    "id": "iiitdmj",
+    "name": "IIITDM Jabalpur",
+    "type": "IIIT",
+    "urls": [
+      "https://www.iiitdmj.ac.in/jobs.php"
+    ],
+    "domains": [
+      "iiitdmj.ac.in"
+    ],
+    "verification": "Official listing located; automated scan pending"
+  }
+]

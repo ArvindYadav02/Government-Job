@@ -1,0 +1,11 @@
+{
+  "max_pages": 3,
+  "max_documents": 35,
+  "timeout": 12,
+  "max_bytes": 12582912,
+  "request_interval": 1.2,
+  "workers": 5,
+  "reminder_days": 2,
+  "notify_categories": [],
+  "daily_summary_hour_ist": 18
+}
